@@ -2,6 +2,8 @@
 # Note that using the **/ wildcard should exclude these types of files from all subdirectories.
 **/*.aux
 **/*.idx
+**/*.ilg
+**/*.ind
 **/*.lof
 **/*.log
 **/*.lot
